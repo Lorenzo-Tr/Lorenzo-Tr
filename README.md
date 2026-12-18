@@ -1,8 +1,7 @@
-- 👋 Hi, I’m @Lorenzo-Tr
-- 👀 I’m interested in new technologies
-- 📫 How to reach me lorenzo.tringali22@gmail.com
+![Lorenzo Tringali · Full-stack developer](./banner.png)
 
-<!---
-Lorenzo-Tr/Lorenzo-Tr is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I like knowing what happens after a click. Sometimes I end up exploring a browser API. Other times I’m rethinking how the data fits together.
+
+I work mostly with **TypeScript, React and Node.js**. I also enjoy building tools for the people I work with.
+
+[Portfolio ↗](https://lorenzotr.fr/en/) · [Email ↗](mailto:lorenzo.tringali22@gmail.com)
